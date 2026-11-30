@@ -4,6 +4,13 @@ Automatically generated daily content.
 
 ---
 
+### 2026-11-30 at 09:51 PM UTC
+
+**Fact of the Day:**
+Sharks existed before trees. Sharks have been around for about 400 million years, while trees evolved around 350 million years ago.
+
+---
+
 ### 2026-11-29 at 05:21 PM UTC
 
 **Fact of the Day:**
