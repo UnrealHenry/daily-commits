@@ -4,6 +4,13 @@ Automatically generated daily content.
 
 ---
 
+### 2026-12-06 at 05:35 PM UTC
+
+**Fact of the Day:**
+Wombat poop is cube-shaped.
+
+---
+
 ### 2026-12-05 at 05:39 PM UTC
 
 **Fact of the Day:**
