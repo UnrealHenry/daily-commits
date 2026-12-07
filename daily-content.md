@@ -4,6 +4,13 @@ Automatically generated daily content.
 
 ---
 
+### 2026-12-07 at 10:21 PM UTC
+
+**Fact of the Day:**
+The dot over the letter 'i' is called a tittle.
+
+---
+
 ### 2026-12-06 at 05:35 PM UTC
 
 **Fact of the Day:**
