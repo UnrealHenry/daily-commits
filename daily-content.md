@@ -4,6 +4,13 @@ Automatically generated daily content.
 
 ---
 
+### 2026-12-24 at 04:01 PM UTC
+
+**Fact of the Day:**
+The unicorn is the national animal of Scotland.
+
+---
+
 ### 2026-12-23 at 04:11 PM UTC
 
 **Fact of the Day:**
