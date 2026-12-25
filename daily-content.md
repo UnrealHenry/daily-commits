@@ -4,6 +4,13 @@ Automatically generated daily content.
 
 ---
 
+### 2026-12-25 at 04:09 PM UTC
+
+**Fact of the Day:**
+The shortest war in history lasted 38 minutes between Britain and Zanzibar in 1896.
+
+---
+
 ### 2026-12-24 at 04:01 PM UTC
 
 **Fact of the Day:**
