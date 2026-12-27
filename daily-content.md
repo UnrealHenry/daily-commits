@@ -4,6 +4,13 @@ Automatically generated daily content.
 
 ---
 
+### 2026-12-27 at 03:48 PM UTC
+
+**Fact of the Day:**
+A group of flamingos is called a 'flamboyance'.
+
+---
+
 ### 2026-12-26 at 03:26 PM UTC
 
 **Fact of the Day:**
